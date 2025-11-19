@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Localization>
+  <String key="Window.Title">
+    <Japanese>ノーマル合成</Japanese>
+    <English>Normal Synthesis</English>
+  </String>
+  <String key="Section.Textures">
+    <Japanese>テクスチャ</Japanese>
+    <English>Textures</English>
+  </String>
+  <String key="Textures.Base.Label">
+    <Japanese>ベース（ターゲット）</Japanese>
+    <English>Base (Target)</English>
+  </String>
+  <String key="Textures.Base.Tooltip">
+    <Japanese>合成結果の基準になるノーマルマップです。RGBの向きを自動補正します。</Japanese>
+    <English>The normal map that acts as the base result. RGB axes are corrected automatically.</English>
+  </String>
+  <String key="Textures.BaseStrength.Label">
+    <Japanese>ベース強度</Japanese>
+    <English>Base Strength</English>
+  </String>
+  <String key="Textures.BaseStrength.Tooltip">
+    <Japanese>ベース法線の偏差を0〜2倍でスケールし、凹凸の強さを調整します。</Japanese>
+    <English>Scales the base normal deviation between 0 and 2 to control how strongly its bumps remain.</English>
+  </String>
+  <String key="Textures.Detail.Label">
+    <Japanese>ディテール（ブレンド）</Japanese>
+    <English>Detail (Blend)</English>
+  </String>
+  <String key="Textures.Detail.Tooltip">
+    <Japanese>ブレンドして追加するノーマルマップです。チャンネル方向は自動で補正されます。</Japanese>
+    <English>The normal map that will be blended into the base. Channels are auto-corrected.</English>
+  </String>
+  <String key="Textures.DetailStrength.Label">
+    <Japanese>ディテール強度</Japanese>
+    <English>Detail Strength</English>
+  </String>
+  <String key="Textures.DetailStrength.Tooltip">
+    <Japanese>ディテール法線の影響度を調整します。1で原寸、2で誇張、0で無効化します。</Japanese>
+    <English>Controls how much the detail normal contributes. 1 keeps it intact, 2 exaggerates, 0 disables.</English>
+  </String>
+  <String key="Textures.Mask.Label">
+    <Japanese>マスク（任意）</Japanese>
+    <English>Mask (Optional)</English>
+  </String>
+  <String key="Textures.Mask.Tooltip">
+    <Japanese>明度をブレンド量として使用します。白でディテール100%、黒でベース100%になります。</Japanese>
+    <English>Uses luminance as the blend weight. White is full detail, black keeps the base.</English>
+  </String>
+  <String key="Section.BlendSettings">
+    <Japanese>ブレンド設定</Japanese>
+    <English>Blend Settings</English>
+  </String>
+  <String key="Blend.DetailTiling.Label">
+    <Japanese>ディテール タイリング</Japanese>
+    <English>Detail Tiling</English>
+  </String>
+  <String key="Blend.DetailTiling.Tooltip">
+    <Japanese>ディテールノーマルのUVタイル数です。0を指定した場合は1として扱います。</Japanese>
+    <English>UV tiling multiplier for the detail normal. Zero values are treated as 1.</English>
+  </String>
+  <String key="Blend.Mode.Label">
+    <Japanese>ブレンドモード</Japanese>
+    <English>Blend Mode</English>
+  </String>
+  <String key="Section.Output">
+    <Japanese>出力</Japanese>
+    <English>Output</English>
+  </String>
+  <String key="Output.Folder.Label">
+    <Japanese>フォルダー</Japanese>
+    <English>Folder</English>
+  </String>
+  <String key="Output.Folder.Tooltip">
+    <Japanese>絶対パス、またはプロジェクト相対パス（例: Assets/Textures）を指定できます。</Japanese>
+    <English>Accepts an absolute path or a project-relative path such as Assets/Textures.</English>
+  </String>
+  <String key="Output.FileName.Label">
+    <Japanese>ファイル名</Japanese>
+    <English>File Name</English>
+  </String>
+  <String key="Output.FileName.Tooltip">
+    <Japanese>拡張子を省略した場合は自動で.pngが付与されます。</Japanese>
+    <English>.png is appended automatically when no extension is provided.</English>
+  </String>
+  <String key="Output.Overwrite.Label">
+    <Japanese>既存ファイルを上書き</Japanese>
+    <English>Overwrite If File Exists</English>
+  </String>
+  <String key="Output.Overwrite.Tooltip">
+    <Japanese>有効にすると同名ファイルを上書きし、無効にすると連番付きの新規ファイルを生成します。</Japanese>
+    <English>When enabled the tool overwrites existing files, otherwise it creates a unique numbered copy.</English>
+  </String>
+  <String key="Output.Preview.Label">
+    <Japanese>保存先:</Japanese>
+    <English>Will save to:</English>
+  </String>
+  <String key="Output.Preview.Tooltip">
+    <Japanese>実際に保存されるパスのプレビューです。</Japanese>
+    <English>Preview of the exact path that will be saved.</English>
+  </String>
+  <String key="Button.Synthesize.Label">
+    <Japanese>合成して保存</Japanese>
+    <English>Synthesize &amp; Save</English>
+  </String>
+  <String key="Button.Synthesize.Tooltip">
+    <Japanese>現在の設定でノーマルマップを合成し、PNGとして保存します。</Japanese>
+    <English>Runs the synthesis with the current settings and saves a PNG.</English>
+  </String>
+  <String key="Status.OutputFolderMissing">
+    <Japanese>出力フォルダーが未設定です。</Japanese>
+    <English>Output folder is not set.</English>
+  </String>
+  <String key="Status.FileNameMissing">
+    <Japanese>ファイル名が未設定です。</Japanese>
+    <English>File name is not set.</English>
+  </String>
+  <String key="Status.Completed">
+    <Japanese>ノーマルマップの合成が完了しました。</Japanese>
+    <English>Normal map synthesis completed.</English>
+  </String>
+  <String key="Dialog.SaveCompleted.Title">
+    <Japanese>ノーマル合成</Japanese>
+    <English>Normal Synthesis</English>
+  </String>
+  <String key="Dialog.SaveCompleted.Message">
+    <Japanese>{0} に保存しました。</Japanese>
+    <English>Saved normal map to {0}</English>
+  </String>
+  <String key="Dialog.SaveCompleted.Ok">
+    <Japanese>OK</Japanese>
+    <English>OK</English>
+  </String>
+  <String key="Language.Toggle.Label">
+    <Japanese>英語表示を有効化</Japanese>
+    <English>Enable English Mode</English>
+  </String>
+  <String key="Language.Toggle.Tooltip">
+    <Japanese>ONにするとUIテキストを英語で表示し、OFFで日本語に戻ります。</Japanese>
+    <English>Switch on to show the UI in English. Turn off to return to Japanese.</English>
+  </String>
+  <String key="BlendMode.Add.Label">
+    <Japanese>加算</Japanese>
+    <English>Additive</English>
+  </String>
+  <String key="BlendMode.Add.Tooltip">
+    <Japanese>ディテール法線を加算して正規化します。細かな凹凸の重ね掛けに向いています。</Japanese>
+    <English>Adds the detail normal to the base and re-normalizes it. Great for stacking subtle bumps.</English>
+  </String>
+  <String key="BlendMode.Replace.Label">
+    <Japanese>置き換え</Japanese>
+    <English>Replace</English>
+  </String>
+  <String key="BlendMode.Replace.Tooltip">
+    <Japanese>マスクで指定された領域をディテール法線で完全に置き換えます。</Japanese>
+    <English>Fully replaces masked areas with the detail normal.</English>
+  </String>
+  <String key="BlendMode.VectorAverage.Label">
+    <Japanese>ベクトル平均</Japanese>
+    <English>Vector Average</English>
+  </String>
+  <String key="BlendMode.VectorAverage.Tooltip">
+    <Japanese>両方の法線を均等に平均化し、滑らかな遷移を作ります。</Japanese>
+    <English>Averages both normals evenly to keep transitions smooth.</English>
+  </String>
+  <String key="BlendMode.PreferSteeper.Label">
+    <Japanese>急峻を優先</Japanese>
+    <English>Prefer Steeper</English>
+  </String>
+  <String key="BlendMode.PreferSteeper.Tooltip">
+    <Japanese>傾斜が大きい方の法線を採用して、立ち上がりの強さを保ちます。</Japanese>
+    <English>Keeps whichever normal has the stronger slope to preserve sharp features.</English>
+  </String>
+  <String key="BlendMode.PreferFlatter.Label">
+    <Japanese>緩やかを優先</Japanese>
+    <English>Prefer Flatter</English>
+  </String>
+  <String key="BlendMode.PreferFlatter.Tooltip">
+    <Japanese>傾斜が小さい方の法線を採用し、なだらかな面を維持します。</Japanese>
+    <English>Keeps the flatter normal to maintain smooth surfaces.</English>
+  </String>
+  <String key="BlendMode.WeightedBySlope.Label">
+    <Japanese>傾斜で加重</Japanese>
+    <English>Weighted By Slope</English>
+  </String>
+  <String key="BlendMode.WeightedBySlope.Tooltip">
+    <Japanese>傾斜量に応じて両法線を加重平均し、急峻な情報を残しつつベースも活かします。</Japanese>
+    <English>Weights both normals by slope so steeper data stands out without losing the base.</English>
+  </String>
+</Localization>
